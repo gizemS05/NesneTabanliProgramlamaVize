@@ -1,0 +1,14 @@
+=== SORU 2: ÇALIŞAN MAAŞ HESAPLAMA ===
+
+Ali: 30000 TL
+Ayşe: 16000 TL
+Toplam maaş: 46000 TL
+
+--- Ek testler ---
+0 saat testi -> Mehmet: 0 TL
+Negatif saat testi -> Hata: Çalışma saati negatif olmayan, sonlu bir sayı olmalıdır.
+Boş ad testi -> Hata: Çalışan adı boş olamaz.
+Geçersiz maaş testi -> Hata: Aylık maaş pozitif ve sonlu bir sayı olmalıdır.
+Geçersiz saat ücreti testi -> Hata: Saat ücreti negatif olmayan, sonlu bir sayı olmalıdır.
+
+Tüm testler tamamlandı.

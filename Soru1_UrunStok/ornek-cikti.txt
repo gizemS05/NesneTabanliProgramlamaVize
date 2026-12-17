@@ -1,0 +1,19 @@
+=== SORU 1: ÜRÜN VE STOK YÖNETİMİ ===
+
+Ürün: Kalem | Fiyat: 10 TL | Stok: 20
+Satış tutarı: 30 TL
+3 satış sonrası stok: 17
+5 ekleme sonrası stok: 22
+Hata: Yetersiz stok! İstenen: 30, mevcut stok: 22
+Hatalı satış sonrası stok: 22
+
+--- Ek testler ---
+Negatif fiyat denemesi -> Hata: Fiyat pozitif ve sonlu bir sayı olmalıdır.
+Negatif stok denemesi -> Hata: Stok sıfır veya pozitif bir tam sayı olmalıdır.
+0 adet satış denemesi -> Hata: Satış adedi pozitif bir tam sayı olmalıdır.
+
+--- Nesnelerin bağımsızlığı ---
+Defterden 4 adet satıldı.
+Ürün: Defter | Fiyat: 25 TL | Stok: 6
+Ürün: Silgi | Fiyat: 5 TL | Stok: 10
+Defterin stoku azaldı ama silginin stoku değişmedi.
